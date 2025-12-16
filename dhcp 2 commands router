@@ -1,0 +1,83 @@
+ip dhcp pool NETWORK_A
+network 2.240.0.0 255.254.0.0
+default-router 2.240.0.1
+dns-server 8.8.8.8
+exit
+
+ip dhcp pool NETWORK_B
+network 2.245.128.0 255.255.248.0
+default-router 2.245.128.1
+dns-server 8.8.8.8
+exit
+
+ip dhcp pool NETWORK_C
+network 2.245.64.0 255.255.224.0
+default-router 2.245.64.1
+dns-server 8.8.8.8
+exit
+
+ip dhcp pool NETWORK_D
+network 2.245.96.0 255.255.240.0
+default-router 2.245.96.1
+dns-server 8.8.8.8
+exit
+
+ip dhcp pool NETWORK_E
+network 2.244.0.0 255.255.0.0
+default-router 2.244.0.1
+dns-server 8.8.8.8
+exit
+
+ip dhcp pool NETWORK_F
+network 2.242.0.0 255.254.0.0
+default-router 2.242.0.1
+dns-server 8.8.8.8
+exit
+
+ip dhcp pool NETWORK_H
+network 2.245.140.0 255.255.255.192
+default-router 2.245.140.1
+dns-server 8.8.8.8
+exit
+
+ip dhcp pool NETWORK_I
+network 2.245.136.0 255.255.254.0
+default-router 2.245.136.1
+dns-server 8.8.8.8
+exit
+
+ip dhcp pool NETWORK_J
+network 2.245.138.0 255.255.254.0
+default-router 2.245.138.1
+dns-server 8.8.8.8
+exit
+
+ip dhcp excluded-address 2.240.0.1
+ip dhcp excluded-address 2.245.128.1
+ip dhcp excluded-address 2.245.64.1
+ip dhcp excluded-address 2.245.96.1
+ip dhcp excluded-address 2.244.0.1
+ip dhcp excluded-address 2.242.0.1
+ip dhcp excluded-address 2.245.140.1
+ip dhcp excluded-address 2.245.136.1
+ip dhcp excluded-address 2.245.138.1
+
+
+
+
+
+
+
+
+
+
+
+no ip dhcp pool NETWORK_A
+no ip dhcp pool NETWORK_B
+no ip dhcp pool NETWORK_C
+no ip dhcp pool NETWORK_D
+no ip dhcp pool NETWORK_E
+no ip dhcp pool NETWORK_F
+no ip dhcp pool NETWORK_H
+no ip dhcp pool NETWORK_I
+no ip dhcp pool NETWORK_J

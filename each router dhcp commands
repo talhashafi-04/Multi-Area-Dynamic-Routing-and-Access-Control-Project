@@ -1,0 +1,36 @@
+en
+conf t
+interface Fa0/1
+ip helper-address 2.245.141.170
+exit
+
+
+en
+conf t
+interface Fa0/0
+ip helper-address 2.245.141.170
+exit
+
+
+
+en
+conf t
+interface Fa0/2
+ip helper-address 2.245.141.66
+exit
+
+interface Fa0/1
+ip helper-address 2.245.141.66
+exit
+
+
+
+
+
+
+
+
+
+interface Fa0/1
+ip helper-address 2.245.141.66
+exit

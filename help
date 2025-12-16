@@ -1,0 +1,60 @@
+en
+conf t
+no router rip
+router rip
+version 2
+network 2.254.141.108
+
+network 2.254.141.116
+network 2.245.120.0
+
+network 2.254.141.108
+
+network 2.254.141.112
+network 2.245.112.0
+
+
+
+
+
+
+router eigrp 11
+redistribute ospf 1 metric 10000 100 255 1 1500
+exit
+router ospf 1
+redistribute eigrp 11 subnets
+exit
+
+
+
+
+
+router ospf 1
+redistribute rip subnets
+exit
+
+router rip
+redistribute ospf 1 metric 5
+exit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+network 2.254.141.72
+
+network 2.254.141.92
+
+network 2.254.141.96
+network 2.254.141.96
+network 2.254.141.96
+network 2.254.141.96

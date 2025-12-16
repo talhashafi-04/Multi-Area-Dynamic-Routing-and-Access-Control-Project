@@ -1,0 +1,12 @@
+interface Fa0/0
+ip nat outside
+exit
+interface Se0/2/0
+ip nat outside
+exit
+interface Se0/1/0
+ip nat outside
+exit
+interface Eth0/0/0
+ip nat outside
+exit
